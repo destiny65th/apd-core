@@ -1,0 +1,24 @@
+---
+title: Factlisted Price Transparency Index and Checked Local Businesses
+homepage: https://factlisted.com/reports/local-business-price-transparency-2026/
+category: Economics
+description: Share of local business websites that publish their own prices, by country and sector (300 randomly chosen sites per country, 28 countries, December 2026), plus 33,441 checked local businesses in 33 countries with source page and check date. CSV, CC BY 4.0.
+version: 2026-12
+keywords: prices, price transparency, local businesses, consumer, small business
+image:
+temporal: 2026-12
+spatial: 33 countries
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: monthly
+specification:
+data_quality: false
+data_dictionary: https://github.com/destiny65th/factlisted-open-data
+language: en
+license: CC BY 4.0
+publisher: Factlisted
+organization: Factlisted
+issued_time: 2026-12
+sources:
+- https://github.com/destiny65th/factlisted-open-data
+- https://huggingface.co/datasets/factlisted/local-business-price-transparency-2026
